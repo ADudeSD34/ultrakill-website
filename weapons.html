@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="EN">
+
+<head>
+
+    <title>ULTRAweapons</title>
+    <link rel="stylesheet" href="ULTRAcss.css">
+    <link href="https://fonts.cdnfonts.com/css/vcr-osd-mono" rel="stylesheet">
+
+
+
+
+
+
+</head>
+
+<body>
+    <audio id="bg-audio" autoplay loop muted>
+        <source src="ultraimg/thefireisgone.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        const audio = document.getElementById("bg-audio");
+
+        function enableAudio() {
+            audio.muted = false;
+            audio.play();
+            document.removeEventListener("click", enableAudio);
+        }
+
+        document.addEventListener("click", enableAudio);
+    </script>
+
+    <button onclick="history.back()" class="back-btn">
+        Go Back
+    </button>
+
+    <div class="wrapper">
+        <div class="box">
+            <img src="ultraimg/banner3.png">
+        </div>
+    </div>
+    <div class="wrapper">
+        <div class="weapontitle">
+            <h1>&nbsp;&nbsp;Weapons</h1>
+        </div>
+        <div class="pfp">
+            <img src="ultraimg/gun.png">
+        </div>
+        <br>
+        <br>
+        <h2>"PEW PEW PEW</h2>
+        <h2>*GUN NOISES*</h2>
+        <h2>KA-BOOM"</h2>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h1>DESCRIPTION</h1>
+        <h2>Weapons are kind of a main part of a fps, right..? It's in the name, "First Person SHOOTER." What can you
+            shoot? Sure there are games that don't have gun looking guns, and shoot lets say slime, but that counts as
+            an fps. So heres a discrition on them. There is a lot, due to how much you can do in this game, like weapon
+            combos, or even how they act. Please don't get bored, it's kinda important...</h2>
+        <br>
+        <br>
+    </div>
+
+
+    <div class="ultrakill-guide">
+
+        <div class="uk-header">
+            <h1>ULTRAKILL Weapons Guide</h1>
+            <p>A breakdown of weapons, variants, and mechanics</p>
+        </div>
+
+        <div class="uk-container">
+
+            <div class="uk-weapon">
+                <h2>Revolver</h2>
+                <p>
+                    precision-based sidearm designed for accuracy and high-skill play. The Revolver
+                    excels at hitting
+                    weak points and chaining advanced techniques for massive damage.
+                </p>
+
+                <div class="uk-variant">
+                    <h3>Piercer</h3>
+                    <ul>
+                        <li>Charged shot pierces through multiple enemies in a straight line</li>
+                        <li>Ideal for clearing groups when enemies line up</li>
+                        <li>Strong against weaker enemies in tight corridors</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Marksman</h3>
+                    <ul>
+                        <li>Throws coins that can be shot mid-air</li>
+                        <li>Ricochet shots automatically target enemies, often hitting weak points</li>
+                        <li>Stacking multiple coins greatly increases damage output</li>
+                        <li>Core tool for advanced combos and stylish play</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Sharpshooter</h3>
+                    <ul>
+                        <li>Fires a projectile that ricochets off surfaces and enemies</li>
+                        <li>Becomes more effective in enclosed or complex environments</li>
+                        <li>Useful for hitting enemies around corners</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="uk-weapon">
+                <h2>Shotgun</h2>
+                <p>A devastating close-range weapon that rewards aggressive play. It also plays a key role in parrying
+                    and explosive combos.</p>
+
+                <div class="uk-variant">
+                    <h3>Core Eject</h3>
+                    <ul>
+                        <li>Launches an explosive core projectile</li>
+                        <li>Core can be shot mid-air to trigger a larger explosion<img src="ultraimg/ultrakill-v1.gif"
+                                class="gif"></li>
+                        <li>Great for juggling enemies and setting up combos</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Pump Charge</h3>
+                    <ul>
+                        <li>Can be pumped to increase damage output</li>
+                        <li>Overpumping deals massive burst damage</li>
+                        <li>Overuse causes self-damage, requiring careful timing</li>
+                    </ul>
+                </div>
+
+                <p><strong>Special:</strong> Shotgun blasts can parry enemy projectiles, turning defense into offense.
+                </p>
+            </div>
+
+            <div class="uk-weapon">
+                <h2>Nailgun</h2>
+                <p>A rapid-fire weapon built for sustained damage and area control. Best used to pressure enemies over
+                    time or control space.</p>
+
+                <div class="uk-variant">
+                    <h3>Attractor</h3>
+                    <ul>
+                        <li>Fires a stream of nails at high speed</li>
+                        <li>Magnets attract nails into a concentrated area</li>
+                        <li>Excellent for trapping enemies or focusing damage</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Overheat</h3>
+                    <ul>
+                        <li>Builds heat while firing continuously</li>
+                        <li>Stored heat can be released for burst damage</li>
+                        <li>Rewards controlled firing instead of constant spraying</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="uk-weapon">
+                <h2>Rocket Launcher</h2>
+                <p>A heavy weapon focused on explosive damage and physics-based interactions. Useful for both offense
+                    and creative setups.</p>
+
+                <div class="uk-variant">
+                    <h3>Freezeframe</h3>
+                    <ul>
+                        <li>Rockets can be frozen in mid-air</li>
+                        <li>Allows traps and delayed explosions</li>
+                        <li>Useful for planning attacks before enemies approach</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>S.R.S. Cannon</h3>
+                    <ul>
+                        <li>Fires a cannonball that can be punched</li>
+                        <li>Punching increases its speed and damage</li>
+                        <li>Can reflect projectiles for creative combat interactions</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="uk-weapon">
+                <h2>Railcannon</h2>
+                <p>A high-damage energy weapon with a shared cooldown. Each shot is powerful, so timing and target
+                    choice are critical.</p>
+
+                <div class="uk-variant">
+                    <h3>Electric</h3>
+                    <ul>
+                        <li>Instant hitscan beam</li>
+                        <li>Chains electricity between multiple enemies</li>
+                        <li>Reliable for consistent high damage</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Screwdriver</h3>
+                    <ul>
+                        <li>Embeds a drill that deals damage over time</li>
+                        <li>Heals the player while active</li>
+                        <li>Useful for survivability in tough fights</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Malicious</h3>
+                    <ul>
+                        <li>Creates a large explosive blast</li>
+                        <li>Extremely effective against groups</li>
+                        <li>Best used for crowd control</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="uk-weapon">
+                <h2>Weapon Combos</h2>
+                <p>ULTRAKILL's combat system is heavily based on chaining weapons together. Mastering these combinations
+                    allows for significantly higher damage and more stylish gameplay.</p>
+
+                <div class="uk-variant">
+                    <h3>Coin + Railcannon (Railcoin)</h3>
+                    <ul>
+                        <li>Throw a coin using the Marksman Revolver</li>
+                        <li>Shoot the coin with the Railcannon</li>
+                        <li>The beam ricochets to enemies, dealing massive damage</li>
+                        <li>One of the strongest single-target combos in the game</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Coin Chain (Multi-Coin Shot)</h3>
+                    <ul>
+                        <li>Throw multiple coins into the air</li>
+                        <li>Shoot them in sequence</li> <img src="ultraimg/ultrakill-v2.gif" class="gif">
+                        <li>Each ricochet increases damage</li>
+                        <li>Highly skill-based but extremely powerful</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Shotgun Core + Explosion</h3>
+                    <ul>
+                        <li>Fire a core using the Core Eject Shotgun</li>
+                        <li>Shoot the core mid-air</li>
+                        <li>Triggers a large explosion</li>
+                        <li>Useful for crowd control and juggling enemies</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Rocket + Punch Boost</h3>
+                    <ul>
+                        <li>Fire a rocket or S.R.S. cannonball</li>
+                        <li>Punch it using the arm</li>
+                        <li>Increases its speed and damage</li>
+                        <li>Can reflect projectiles back at enemies</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Magnet + Nailgun Trap</h3>
+                    <ul>
+                        <li>Place a magnet using the Attractor Nailgun</li>
+                        <li>Fire nails into the area</li>
+                        <li>Nails cluster tightly for sustained damage</li>
+                        <li>Effective for locking down enemy movement</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Railcannon + Screwdriver Follow-up</h3>
+                    <ul>
+                        <li>Hit an enemy with a high-damage attack first</li>
+                        <li>Follow up with the Screwdriver Railcannon</li>
+                        <li>Applies damage over time and healing</li>
+                        <li>Useful in longer fights</li>
+                    </ul>
+                </div>
+
+                <div class="uk-variant">
+                    <h3>Parry + Shotgun Blast</h3>
+                    <ul>
+                        <li>Parry an enemy projectile with precise timing</li>
+                        <li>Immediately follow with a shotgun blast</li>
+                        <li>Deals massive burst damage at close range</li>
+                        <li>Turns defense into offense</li>
+                    </ul>
+                </div>
+
+            </div>
+
+
+
+
+            <div class="uk-weapon">
+                <h2>Alternate Weapons</h2>
+                <p>There are currently 3 alternate weapon types in the game. But man are they powerful, only when used
+                    right.</p>
+
+                <div class="uk-variant">
+                    <h2>Revolver → Slab Revolver</h2>
+                    <h3>Variants:</h3>
+                    <ul>
+                        <li>Slab Piercer</li>
+                        <li>Slab Marksman</li>
+                        <li>Slab Sharpshooter</li>
+                    </ul>
+                </div>
+                <div class="uk-variant">
+                    <h3>Main difference:</h3>
+                    <ul>
+                        <li>Slower firing</li>
+                        <li>Much higher damage</li>
+                        <li>Piercing shots</li>
+                        <li>No locational/headshot bonuses</li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <div class="uk-weapon">
+
+                <div class="uk-variant">
+                    <h2>Shotgun → Jackhammer / Impact Hammer</h2>
+                    <h3>Variants:</h3>
+                    <ul>
+                        <li>Core Eject Jackhammer</li>
+                        <li>Pump Charge Jackhammer</li>
+                        <li>Sawed-On Jackhammer</li>
+                    </ul>
+                </div>
+                <div class="uk-variant">
+                    <h3>Main difference:</h3>
+                    <ul>
+                        <li>Becomes a melee weapon</li>
+                        <li>Damage scales with movement speed</li>
+                        <li>Massive burst damage at high velocity</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="uk-weapon">
+                <div class="uk-variant">
+                    <h2>Nailgun → Sawblade Launcher</h2>
+                    <h3>Variants:</h3>
+                    <ul>
+                        <li>Attractor Sawblade Launcher</li>
+                        <li>Overheat Sawblade Launcher</li>
+                        <li>JumpStart Sawblade Launcher</li>
+                    </ul>
+                </div>
+                <div class="uk-variant">
+                    <h3>Main difference:</h3>
+                    <ul>
+                        <li>Fires spinning sawblades instead of nails</li><img src="ultraimg/ultrakill-gabriel.gif"
+                            class="gif">
+                        <li>Saws ricochet and pierce</li>
+                        <li>Better trap/setup weapon</li>
+                        <li>Lower ammo and fire rate</li>
+                    </ul>
+                </div>
+            </div>
+
+
+        </div> <!--weapon con-->
+
+        
+        <div class="wrapper">
+            <h1>HOW TO GET WEAPONS</h1>
+            <h2>Your first weapon is found while doing the intro. You need to grab it to continue. The other main guns
+                are
+                found throughout the game too, also forces you to take them to continue throughout the game! Alternate
+                weapons are a challange on purpose, because they are VERY good. For the revolver, you need to click a
+                button
+                on EVERY level across the Limbo layer, then go to 1-4, and go to the secret room and the wall should be
+                open! Best part is, thats the most easy! The sawblade you need to beat 4-4, get the whiplash arm, THEN
+                replay 4-4 again, but there's a secret skull near where you spawn, through a crack in a door. The door
+                will
+                open, then you use the Railcannon on this little thing of water, and ANOTHER door opens, and you can
+                claim <img src="ultraimg/ultrakill-ultra-kill.gif" class="gif">
+                it. Slightly harder, but not too bad. The jackhammer will take you ages, good luck! Go to 7-2, and
+                throughout the level, you will see these yellow grapple orbs. You shortly notice that they are a timer.
+                There are a couple of spots that you have to activate it, and move fast to the end of the grapple
+                puzzle.
+                You only have 0.25 second of freedom, then if you miss it, you restart. You have to do that 3 DIFFERENT
+                TIMES. EVery mess up, restart from the start. You need a lot of skill to get it, and also need to not
+                rage
+                quit. (Or you can use no-clip, it counts as cheating, but for some reason counts as you getting it) Then
+                you
+                need to go torough a top of a random building, and claim it! The hardest, even with no-clip, so
+                goodluck!
+            </h2>
+
+        </div>
+</body>
+
+</html>

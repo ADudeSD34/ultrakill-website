@@ -1,0 +1,297 @@
+body {
+    background-color: rgb(124, 9, 9);
+    font-family: 'VCR OSD Mono', sans-serif;
+    color: black;
+    line-height: 1.5;
+    cursor: url("ultraimg/cursor.png"), auto;
+
+}
+
+
+
+
+
+.banner {
+    margin-left: 230px;
+}
+
+.banner2 {
+    margin-left: 390px;
+}
+
+.wrapper {
+    /* width: 100%; */
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.menu {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-style: groove;
+    border-width: 5px;
+    padding: 10px;
+    border-color: rgb(122, 2, 2);
+    background-color: rgb(97, 97, 97);
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+
+.v1 {
+    border-style: groove;
+    border-color: blue;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.v2 {
+    border-style: groove;
+    border-color: blue;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.gabriel {
+    border-style: groove;
+    border-color: blue;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.mino {
+    border-style: groove;
+    border-color: blue;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.pew {
+    border-style: groove;
+    border-color: blue;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.arm {
+    border-style: groove;
+    border-color: blue;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.V1title {
+    color: blue;
+}
+
+.V2title {
+    color: red;
+}
+
+.gabetitle {
+    color: goldenrod;
+}
+
+.minotitle {
+    color: whitesmoke;
+}
+
+.weapontitle {
+    color: gray;
+}
+
+.armtitle {
+    color: rgb(0, 46, 8);
+}
+
+.pfp {
+    float: left;
+    margin-right: 25px;
+}
+
+.box {
+    margin: auto;
+    width: 750px;
+}
+
+.box2 {
+    margin: auto;
+    width: 400px;
+}
+
+
+.gif {
+    float: right;
+    padding: 10px;
+}
+
+.gif2 {
+    float: left;
+    padding: 10px;
+}
+
+.back-btn {
+    background-color: rgb(0, 0, 0);
+    /* button color */
+    color: white;
+    /* text color */
+    border: none;
+    /* remove default border */
+    padding: 10px 16px;
+    font-size: 16px;
+    border-radius: 6px;
+    /* rounded corners */
+    cursor: pointer;
+    float: left;
+    margin-left: 25px;
+    margin-top: 25px;
+}
+
+.back-btn:hover {
+    background-color: rgb(27, 27, 27);
+    /* darker on hover */
+}
+
+h1 {
+    font-size: 40px;
+}
+
+
+.image-container {
+    position: relative;
+    width: 250px;
+}
+
+.image-container img {
+    width: 100%;
+    display: block;
+    transition: opacity 0.3s ease;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 24px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.image-container:hover img {
+    opacity: 0.3;
+}
+
+.image-container:hover .overlay {
+    opacity: 1;
+}
+
+.link-wrapper {
+    display: inline-block;
+    text-decoration: none;
+    color: inherit;
+    border-style: groove;
+    border-color: blue;
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+
+
+
+
+
+
+
+/* Header */
+.ultrakill-guide .uk-header {
+    background: #1a1a1a;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #ff0033;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.ultrakill-guide .uk-header h1 {
+    margin: 0;
+    color: #ff0033;
+}
+
+.ultrakill-guide .uk-header p {
+    margin: 5px 0 0;
+}
+
+/* Container */
+.ultrakill-guide .uk-container {
+    max-width: 900px;
+    margin: 0 auto;
+    /* centers the boxes */
+}
+
+/* Weapon Cards */
+.ultrakill-guide .uk-weapon {
+    margin-bottom: 25px;
+    padding: 20px;
+    background: #1a1a1a;
+    border-left: 5px solid #ff0033;
+    border-radius: 8px;
+}
+
+.ultrakill-guide .uk-weapon h2 {
+    color: #ff4d6d;
+}
+
+/* Variants */
+.ultrakill-guide .uk-variant {
+    margin-top: 10px;
+    padding-left: 15px;
+    border-left: 2px solid #555;
+}
+
+.ultrakill-guide ul {
+    margin: 5px 0 10px 20px;
+}
+
+
+
+.uk-variant h3 {
+    color: #630000;
+    font-size: 25px;
+}
+
+.uk-variant li {
+    color: #555;
+    font-size: 20px;
+}
+
+.uk-weapon p {
+    font-size: 17px;
+    color: #555;
+}
+
+.normal {
+    font-size: 25px
+}
